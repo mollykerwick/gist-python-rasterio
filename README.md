@@ -1,4 +1,4 @@
-# Remote Sensing and Geospatial Analysis
+# GIS with Python
 
 ## Project Description
 Repository for working with tabular, vector, and raster GIS data using Python. Repo includes examples of software development workflows including code testing, version control, and documentation. Jupyter Notebooks include example analysis using Python libraries Pandas, GeoPandas, and Rasterio.
